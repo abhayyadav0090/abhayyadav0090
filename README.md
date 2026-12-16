@@ -2,7 +2,7 @@
 
 B.Tech IT student at Rajkiya Engineering College, Bijnor. I build full-stack web apps with the MERN stack and practice DSA in C++.
 
-[Portfolio](https://abhayyadav0090.github.io/portfolio/) · [Portfolio 2](https://abhayyadav0090.github.io/portfolio2/) · [All Projects](https://abhayyadav0090.github.io/All-Projects/) · [LinkedIn](https://www.linkedin.com/in/abhay-yadav-6923742b5/) · [X](https://x.com/abhayyadav19955) · [LeetCode](https://leetcode.com/u/abhayyadav19955/) · [Codolio](https://codolio.com/profile/Abhayyadav0090)
+[Portfolio](https://abhayyadav0090.github.io/portfolio/) · [Portfolio 2](https://abhayyadav0090.github.io/portfolio2/) · [All Projects](https://abhayyadav0090.github.io/All-Projects/) · [LinkedIn](https://www.linkedin.com/in/abhayyadav19955/) · [X](https://x.com/abhayyadav19955) · [LeetCode](https://leetcode.com/u/abhayyadav19955/) · [Codolio](https://codolio.com/profile/Abhayyadav0090)
 
 ---
 
