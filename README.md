@@ -9,7 +9,7 @@
 ## Featured Projects
 
 - **[NexOS](https://ai-aqit.onrender.com)**: full-stack productivity workspace (`v5.4.1`) with Kanban board, calendar timeblocking, focus timer, 52-week habit heatmaps & reminders, rich notes, Study Studio, and **NexAI** powered by Google Gemini. *HTML, CSS, JavaScript, Node.js, Express, MongoDB, Gemini API* · [Code](https://github.com/abhayyadav0090/AI)
-- **[Jan Samadhan](https://jana-samadhan.vercel.app/)**: civic-tech platform where citizens report local issues and get AI-powered triage through the Gemini API. Built for Smart India Hackathon 2026. *React, Node.js, Express, MongoDB, Tailwind CSS, Gemini API* · [Code](https://github.com/abhayyadav0090/jana-samadhan)
+- **[Jan Samadhan](https://jana-samadhan.vercel.app/)**: civic-tech platform where citizens report local issues and get AI-powered triage through the Gemini API. Built for the REC Bijnor Internal Hackathon 2026 (SIH 2026 college round, Sep 2026). *React, Node.js, Express, MongoDB, Tailwind CSS, Gemini API* · [Code](https://github.com/abhayyadav0090/jana-samadhan)
 - **[Kartik Maas](https://kartik-maas.onrender.com/)**: 30-day Damodar Vows tracker built for ISKCON with Google sign-in, customizable vows, per-vow web push reminders, 30-day heatmap analytics, and multi-layer offline caching. *HTML, CSS, JavaScript, Node.js, MongoDB* · [Code](https://github.com/abhayyadav0090/kartik-maas)
 - **[behanced](https://behanced.vercel.app/)**: AKTU college PYQ archive sorting CT1, CT2, and End-Sem papers with login-free direct camera upload and offline PDF caching. *HTML, CSS, JavaScript, Node.js, MongoDB*
 
@@ -37,4 +37,5 @@
 ## Experience
 
 - **National Summer Internship (NSI), DSA in C++** — IIT Kanpur
+- **REC Bijnor Internal Hackathon 2026 (SIH 2026 College Round)** — Participant, with RAISE Foundation (Sep 2026)
 - **Kartik Maas (Damodar Vows)** — Developed for ISKCON devotees
